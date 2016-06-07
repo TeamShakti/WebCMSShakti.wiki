@@ -1,4 +1,4 @@
-**VM Environment**
+. . **VM Environment**
 
 1.	Installation of Ubuntu 14.04 on virtual box.
 2.	Set static ip 172.28.1.XX (whichever available)
